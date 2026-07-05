@@ -8,11 +8,11 @@ namespace WebApplication1.Controllers
 {
     [ApiController]
     [Route("api/employees")]
-    public class EmployeeManagementController : ControllerBase
+    public class EmployeeManagementController : Controller
     {
         private readonly AppService _appService;
 
-        public EmployeeManagementController(AppService appService)
+        public EmployeeManagementController(AppService appService)s
         {
             _appService = appService;
         }
@@ -74,13 +74,14 @@ namespace WebApplication1.Controllers
         [HttpDelete("{name}")]
         public IActionResult DeleteEmployee(string name)
         {
-            var existingAccount = _appService.FetchEmployee(name);
+            var existingEmployee = _appService.FetchEmployee(name);
 
-            if (existingAccount == null)
+            if (existingEmployee == null)
             {
-                return NotFound();
+                return NotFound($"Employee '{name}' not found.");
             }
-           object value = _appService.DeleteEmployee(name);
+
+            _appService.DeleteEmployee(name);
 
             return NoContent();
         }
