@@ -1,0 +1,44 @@
+[
+  {
+    "Name": "Mikeal",
+    "Status": "Unknown",
+    "Details": "General",
+    "Salary": 10000.00,
+    "Department": "Toy store"
+  },
+  {
+    "Name": "Polly",
+    "Status": "Unknown",
+    "Details": "General",
+    "Salary": 100.00,
+    "Department": "Shoe store"
+  },
+  {
+    "Name": "Abby",
+    "Status": "Unknown",
+    "Details": "General",
+    "Salary": 10110.00,
+    "Department": "Garden store"
+  },
+  {
+    "Name": "Linda",
+    "Status": "Hired",
+    "Details": "Senior",
+    "Salary": 110.00,
+    "Department": "Garden store"
+  },
+  {
+    "Name": "ammy",
+    "Status": "Hired",
+    "Details": "Senior",
+    "Salary": 110.00,
+    "Department": "Garden store"
+  },
+  {
+    "Name": "Ash",
+    "Status": "Hired",
+    "Details": "Senior",
+    "Salary": 10.00,
+    "Department": "Pokemon store"
+  }
+]
