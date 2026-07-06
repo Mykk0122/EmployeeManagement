@@ -14,13 +14,6 @@
     "Department": "Shoe store"
   },
   {
-    "Name": "Abby",
-    "Status": "Unknown",
-    "Details": "General",
-    "Salary": 10110.00,
-    "Department": "Garden store"
-  },
-  {
     "Name": "Linda",
     "Status": "Hired",
     "Details": "Senior",
@@ -36,6 +29,13 @@
   },
   {
     "Name": "Ash",
+    "Status": "Hired",
+    "Details": "Senior",
+    "Salary": 10.00,
+    "Department": "Pokemon store"
+  },
+  {
+    "Name": "Abby",
     "Status": "Hired",
     "Details": "Senior",
     "Salary": 10.00,

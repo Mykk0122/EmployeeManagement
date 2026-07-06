@@ -12,7 +12,7 @@ namespace WebApplication1.Controllers
     {
         private readonly AppService _appService;
 
-        public EmployeeManagementController(AppService appService)s
+        public EmployeeManagementController(AppService appService)
         {
             _appService = appService;
         }
@@ -33,7 +33,7 @@ namespace WebApplication1.Controllers
         }
 
         [HttpPost]
-        public IActionResult CreateAccount([FromBody] EmployeeViewModel account)
+        public IActionResult CreateEmployee([FromBody] EmployeeViewModel account)
         {
             if (account == null) return BadRequest("Data required.");
 
@@ -62,7 +62,7 @@ namespace WebApplication1.Controllers
                 return NotFound($"Employee '{name}' not found.");
             }
             _appService.ProcessEmployee(
-                name, 
+                name,
                 updatedData.Status,
                 updatedData.Details,
                 updatedData.Salary,
@@ -74,13 +74,15 @@ namespace WebApplication1.Controllers
         [HttpDelete("{name}")]
         public IActionResult DeleteEmployee(string name)
         {
-            var existingEmployee = _appService.FetchEmployee(name);
+            
+            var existingAccount = _appService.FetchEmployee(name);
 
-            if (existingEmployee == null)
+            if (existingAccount == null)
             {
-                return NotFound($"Employee '{name}' not found.");
+                return NotFound($"Account '{name}' not found.");
             }
 
+        
             _appService.DeleteEmployee(name);
 
             return NoContent();
